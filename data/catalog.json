@@ -1,0 +1,2128 @@
+[
+  {
+    "name": ".NET Framework 4.5",
+    "url": "https://www.shl.com/products/product-catalog/view/net-framework-4-5/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in .NET Framework 4.5. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0000",
+    "search_text": ".NET Framework 4.5 Multiple-choice knowledge/skills test measuring proficiency in .NET Framework 4.5. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": ".NET MVC (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-mvc-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in .NET MVC. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0001",
+    "search_text": ".NET MVC (New) Multiple-choice knowledge/skills test measuring proficiency in .NET MVC. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": ".NET MVVM (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-mvvm-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in .NET MVVM. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0002",
+    "search_text": ".NET MVVM (New) Multiple-choice knowledge/skills test measuring proficiency in .NET MVVM. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": ".NET WCF (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-wcf-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in .NET WCF. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0003",
+    "search_text": ".NET WCF (New) Multiple-choice knowledge/skills test measuring proficiency in .NET WCF. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": ".NET WPF (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-wpf-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in .NET WPF. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0004",
+    "search_text": ".NET WPF (New) Multiple-choice knowledge/skills test measuring proficiency in .NET WPF. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": ".NET XAML (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-xaml-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in .NET XAML. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0005",
+    "search_text": ".NET XAML (New) Multiple-choice knowledge/skills test measuring proficiency in .NET XAML. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "360 Digital Report",
+    "url": "https://www.shl.com/products/product-catalog/view/360-digital-report/",
+    "test_type": [
+      "D"
+    ],
+    "source": "live_scrape_verified",
+    "description": "SHL assessment covering 360 Digital Report. Test type(s): Development & 360.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Development & 360"
+    ],
+    "id": "shl-0006",
+    "search_text": "360 Digital Report SHL assessment covering 360 Digital Report. Test type(s): Development & 360. general_knowledge_skills Development & 360 "
+  },
+  {
+    "name": "360\u00b0 Multi-Rater Feedback System (MFS)",
+    "url": "https://www.shl.com/products/product-catalog/view/360-multi-rater-feedback-system-mfs/",
+    "test_type": [
+      "D",
+      "P"
+    ],
+    "source": "live_scrape_verified",
+    "description": "SHL assessment covering 360\u00b0 Multi-Rater Feedback System (MFS). Test type(s): Development & 360, Personality & Behavior.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Development & 360",
+      "Personality & Behavior"
+    ],
+    "id": "shl-0007",
+    "search_text": "360\u00b0 Multi-Rater Feedback System (MFS) SHL assessment covering 360\u00b0 Multi-Rater Feedback System (MFS). Test type(s): Development & 360, Personality & Behavior. general_knowledge_skills Development & 360 Personality & Behavior "
+  },
+  {
+    "name": "Accounts Payable (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-payable-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Accounts Payable. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "finance_accounting",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0008",
+    "search_text": "Accounts Payable (New) Multiple-choice knowledge/skills test measuring proficiency in Accounts Payable. Used to screen candidates on job-relevant technical or functional knowledge. finance_accounting Knowledge & Skills "
+  },
+  {
+    "name": "Accounts Payable Simulation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-payable-simulation-new/",
+    "test_type": [
+      "S"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Hands-on simulation-based assessment for Accounts Payable Simulation, evaluating applied, job-realistic performance rather than multiple-choice recall.",
+    "category": "finance_accounting",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Simulations"
+    ],
+    "id": "shl-0009",
+    "search_text": "Accounts Payable Simulation (New) Hands-on simulation-based assessment for Accounts Payable Simulation, evaluating applied, job-realistic performance rather than multiple-choice recall. finance_accounting Simulations "
+  },
+  {
+    "name": "Accounts Receivable (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-receivable-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Accounts Receivable. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "finance_accounting",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0010",
+    "search_text": "Accounts Receivable (New) Multiple-choice knowledge/skills test measuring proficiency in Accounts Receivable. Used to screen candidates on job-relevant technical or functional knowledge. finance_accounting Knowledge & Skills "
+  },
+  {
+    "name": "Accounts Receivable Simulation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-receivable-simulation-new/",
+    "test_type": [
+      "S"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Hands-on simulation-based assessment for Accounts Receivable Simulation, evaluating applied, job-realistic performance rather than multiple-choice recall.",
+    "category": "finance_accounting",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Simulations"
+    ],
+    "id": "shl-0011",
+    "search_text": "Accounts Receivable Simulation (New) Hands-on simulation-based assessment for Accounts Receivable Simulation, evaluating applied, job-realistic performance rather than multiple-choice recall. finance_accounting Simulations "
+  },
+  {
+    "name": "ADEPT-15",
+    "url": "https://www.shl.com/products/product-catalog/view/adept-15/",
+    "test_type": [
+      "P"
+    ],
+    "description": "A modern, adaptive workplace personality assessment measuring 15 aspects of behavior at work across three factors: getting along, getting ahead, and getting things done.",
+    "job_levels": [
+      "Professional Individual Contributor",
+      "Manager",
+      "Graduate"
+    ],
+    "category": "personality",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Personality & Behavior"
+    ],
+    "id": "shl-0012",
+    "search_text": "ADEPT-15 A modern, adaptive workplace personality assessment measuring 15 aspects of behavior at work across three factors: getting along, getting ahead, and getting things done. personality Personality & Behavior Professional Individual Contributor Manager Graduate"
+  },
+  {
+    "name": "ADO.NET (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ado-net-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in ADO.NET. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0013",
+    "search_text": "ADO.NET (New) Multiple-choice knowledge/skills test measuring proficiency in ADO.NET. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "Adobe Experience Manager (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/adobe-experience-manager-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Adobe Experience Manager. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0014",
+    "search_text": "Adobe Experience Manager (New) Multiple-choice knowledge/skills test measuring proficiency in Adobe Experience Manager. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": "Adobe Photoshop CC",
+    "url": "https://www.shl.com/products/product-catalog/view/adobe-photoshop-cc/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Adobe Photoshop CC. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0015",
+    "search_text": "Adobe Photoshop CC Multiple-choice knowledge/skills test measuring proficiency in Adobe Photoshop CC. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": "Aeronautical Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/aeronautical-engineering-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Aeronautical Engineering. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "technical_knowledge",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0016",
+    "search_text": "Aeronautical Engineering (New) Multiple-choice knowledge/skills test measuring proficiency in Aeronautical Engineering. Used to screen candidates on job-relevant technical or functional knowledge. technical_knowledge Knowledge & Skills "
+  },
+  {
+    "name": "Aerospace Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/aerospace-engineering-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Aerospace Engineering. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "technical_knowledge",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0017",
+    "search_text": "Aerospace Engineering (New) Multiple-choice knowledge/skills test measuring proficiency in Aerospace Engineering. Used to screen candidates on job-relevant technical or functional knowledge. technical_knowledge Knowledge & Skills "
+  },
+  {
+    "name": "Agile Software Development",
+    "url": "https://www.shl.com/products/product-catalog/view/agile-software-development/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Agile Software Development. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0018",
+    "search_text": "Agile Software Development Multiple-choice knowledge/skills test measuring proficiency in Agile Software Development. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": "Agile Testing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/agile-testing-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Agile Testing. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0019",
+    "search_text": "Agile Testing (New) Multiple-choice knowledge/skills test measuring proficiency in Agile Testing. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": "AI Skills",
+    "url": "https://www.shl.com/products/product-catalog/view/ai-skills/",
+    "test_type": [
+      "P"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Behavioral/personality assessment related to AI Skills, used to evaluate workplace style and fit.",
+    "category": "personality",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Personality & Behavior"
+    ],
+    "id": "shl-0020",
+    "search_text": "AI Skills Behavioral/personality assessment related to AI Skills, used to evaluate workplace style and fit. personality Personality & Behavior "
+  },
+  {
+    "name": "Amazon Web Services (AWS) Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Amazon Web Services (AWS) Development. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0021",
+    "search_text": "Amazon Web Services (AWS) Development (New) Multiple-choice knowledge/skills test measuring proficiency in Amazon Web Services (AWS) Development. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "Android Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/android-development-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Android Development. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0022",
+    "search_text": "Android Development (New) Multiple-choice knowledge/skills test measuring proficiency in Android Development. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "Angular 6 (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/angular-6-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Angular 6. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0023",
+    "search_text": "Angular 6 (New) Multiple-choice knowledge/skills test measuring proficiency in Angular 6. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "AngularJS (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/angularjs-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in AngularJS. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0024",
+    "search_text": "AngularJS (New) Multiple-choice knowledge/skills test measuring proficiency in AngularJS. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": "Apache Hadoop (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-hadoop-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Apache Hadoop. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0025",
+    "search_text": "Apache Hadoop (New) Multiple-choice knowledge/skills test measuring proficiency in Apache Hadoop. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "Apache Hadoop Extensions (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-hadoop-extensions-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Apache Hadoop Extensions. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0026",
+    "search_text": "Apache Hadoop Extensions (New) Multiple-choice knowledge/skills test measuring proficiency in Apache Hadoop Extensions. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "Apache HBase (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-hbase-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Apache HBase. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0027",
+    "search_text": "Apache HBase (New) Multiple-choice knowledge/skills test measuring proficiency in Apache HBase. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "Apache Hive (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-hive-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Apache Hive. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0028",
+    "search_text": "Apache Hive (New) Multiple-choice knowledge/skills test measuring proficiency in Apache Hive. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "Apache Kafka (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-kafka-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Apache Kafka. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0029",
+    "search_text": "Apache Kafka (New) Multiple-choice knowledge/skills test measuring proficiency in Apache Kafka. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "Apache Pig (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-pig-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Apache Pig. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0030",
+    "search_text": "Apache Pig (New) Multiple-choice knowledge/skills test measuring proficiency in Apache Pig. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": "Apache Spark (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-spark-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Apache Spark. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0031",
+    "search_text": "Apache Spark (New) Multiple-choice knowledge/skills test measuring proficiency in Apache Spark. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "ASP .NET with C# (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/asp-net-with-c-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in ASP .NET with C#. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0032",
+    "search_text": "ASP .NET with C# (New) Multiple-choice knowledge/skills test measuring proficiency in ASP .NET with C#. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": "ASP.NET 4.5",
+    "url": "https://www.shl.com/products/product-catalog/view/asp-net-4-5/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in ASP.NET 4.5. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0033",
+    "search_text": "ASP.NET 4.5 Multiple-choice knowledge/skills test measuring proficiency in ASP.NET 4.5. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "Assessment and Development Center Exercises",
+    "url": "https://www.shl.com/products/product-catalog/view/assessment-and-development-center-exercises/",
+    "test_type": [
+      "E"
+    ],
+    "source": "live_scrape_verified",
+    "description": "SHL assessment covering Assessment and Development Center Exercises. Test type(s): Assessment Exercises.",
+    "category": "assessment_exercise",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Assessment Exercises"
+    ],
+    "id": "shl-0034",
+    "search_text": "Assessment and Development Center Exercises SHL assessment covering Assessment and Development Center Exercises. Test type(s): Assessment Exercises. assessment_exercise Assessment Exercises "
+  },
+  {
+    "name": "Automata (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-new/",
+    "test_type": [
+      "S"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Hands-on simulation-based assessment for Automata, evaluating applied, job-realistic performance rather than multiple-choice recall.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Simulations"
+    ],
+    "id": "shl-0035",
+    "search_text": "Automata (New) Hands-on simulation-based assessment for Automata, evaluating applied, job-realistic performance rather than multiple-choice recall. programming Simulations "
+  },
+  {
+    "name": "Automata - Fix (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-fix-new/",
+    "test_type": [
+      "S"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Hands-on simulation-based assessment for Automata - Fix, evaluating applied, job-realistic performance rather than multiple-choice recall.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Simulations"
+    ],
+    "id": "shl-0036",
+    "search_text": "Automata - Fix (New) Hands-on simulation-based assessment for Automata - Fix, evaluating applied, job-realistic performance rather than multiple-choice recall. programming Simulations "
+  },
+  {
+    "name": "Automata - SQL (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-sql-new/",
+    "test_type": [
+      "S"
+    ],
+    "description": "A hands-on coding simulation where candidates write and execute real SQL queries against a live database, auto-graded for correctness and efficiency.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "category": "simulation",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Simulations"
+    ],
+    "id": "shl-0037",
+    "search_text": "Automata - SQL (New) A hands-on coding simulation where candidates write and execute real SQL queries against a live database, auto-graded for correctness and efficiency. simulation Simulations Mid-Professional Professional Individual Contributor"
+  },
+  {
+    "name": "Automata Data Science (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-data-science-new/",
+    "test_type": [
+      "S"
+    ],
+    "description": "A hands-on coding simulation for data science tasks in Python (data wrangling, analysis, model building), auto-graded for correctness.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "category": "simulation",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Simulations"
+    ],
+    "id": "shl-0038",
+    "search_text": "Automata Data Science (New) A hands-on coding simulation for data science tasks in Python (data wrangling, analysis, model building), auto-graded for correctness. simulation Simulations Mid-Professional Professional Individual Contributor"
+  },
+  {
+    "name": "Automata Data Science Pro (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-data-science-pro-new/",
+    "test_type": [
+      "S"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Hands-on simulation-based assessment for Automata Data Science Pro, evaluating applied, job-realistic performance rather than multiple-choice recall.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Simulations"
+    ],
+    "id": "shl-0039",
+    "search_text": "Automata Data Science Pro (New) Hands-on simulation-based assessment for Automata Data Science Pro, evaluating applied, job-realistic performance rather than multiple-choice recall. programming Simulations "
+  },
+  {
+    "name": "Automata Front End",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-front-end/",
+    "test_type": [
+      "S"
+    ],
+    "description": "A hands-on coding simulation for front-end development tasks (HTML/CSS/JavaScript), auto-graded on functional correctness and visual output.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "category": "simulation",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Simulations"
+    ],
+    "id": "shl-0040",
+    "search_text": "Automata Front End A hands-on coding simulation for front-end development tasks (HTML/CSS/JavaScript), auto-graded on functional correctness and visual output. simulation Simulations Mid-Professional Professional Individual Contributor"
+  },
+  {
+    "name": "Automata Pro (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-pro-new/",
+    "test_type": [
+      "S"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Hands-on simulation-based assessment for Automata Pro, evaluating applied, job-realistic performance rather than multiple-choice recall.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Simulations"
+    ],
+    "id": "shl-0041",
+    "search_text": "Automata Pro (New) Hands-on simulation-based assessment for Automata Pro, evaluating applied, job-realistic performance rather than multiple-choice recall. programming Simulations "
+  },
+  {
+    "name": "Automata Selenium",
+    "url": "https://www.shl.com/products/product-catalog/view/automata-selenium/",
+    "test_type": [
+      "S"
+    ],
+    "description": "A hands-on coding simulation where candidates write real automated test scripts using Selenium, auto-graded for correctness and test coverage. Predicts on-the-job QA automation ability better than multiple-choice alone.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "category": "simulation",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Simulations"
+    ],
+    "id": "shl-0042",
+    "search_text": "Automata Selenium A hands-on coding simulation where candidates write real automated test scripts using Selenium, auto-graded for correctness and test coverage. Predicts on-the-job QA automation ability better than multiple-choice alone. simulation Simulations Mid-Professional Professional Individual Contributor"
+  },
+  {
+    "name": "Automation Anywhere RPA Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automation-anywhere-rpa-development-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Automation Anywhere RPA Development. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0043",
+    "search_text": "Automation Anywhere RPA Development (New) Multiple-choice knowledge/skills test measuring proficiency in Automation Anywhere RPA Development. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "Automotive Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automotive-engineering-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Automotive Engineering. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "technical_knowledge",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0044",
+    "search_text": "Automotive Engineering (New) Multiple-choice knowledge/skills test measuring proficiency in Automotive Engineering. Used to screen candidates on job-relevant technical or functional knowledge. technical_knowledge Knowledge & Skills "
+  },
+  {
+    "name": "Basic Biology (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/basic-biology-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Basic Biology. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "technical_knowledge",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0045",
+    "search_text": "Basic Biology (New) Multiple-choice knowledge/skills test measuring proficiency in Basic Biology. Used to screen candidates on job-relevant technical or functional knowledge. technical_knowledge Knowledge & Skills "
+  },
+  {
+    "name": "Basic Computer Literacy (Windows 10) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/basic-computer-literacy-windows-10-new/",
+    "test_type": [
+      "S",
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "SHL assessment covering Basic Computer Literacy (Windows 10). Test type(s): Simulations, Knowledge & Skills.",
+    "category": "office_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Simulations",
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0046",
+    "search_text": "Basic Computer Literacy (Windows 10) (New) SHL assessment covering Basic Computer Literacy (Windows 10). Test type(s): Simulations, Knowledge & Skills. office_skills Simulations Knowledge & Skills "
+  },
+  {
+    "name": "Basic Statistics (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/basic-statistics-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Basic Statistics. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "technical_knowledge",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0047",
+    "search_text": "Basic Statistics (New) Multiple-choice knowledge/skills test measuring proficiency in Basic Statistics. Used to screen candidates on job-relevant technical or functional knowledge. technical_knowledge Knowledge & Skills "
+  },
+  {
+    "name": "Biochemistry (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/biochemistry-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Biochemistry. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0048",
+    "search_text": "Biochemistry (New) Multiple-choice knowledge/skills test measuring proficiency in Biochemistry. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": "Biotech Lab Techniques (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/biotech-lab-techniques-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Biotech Lab Techniques. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0049",
+    "search_text": "Biotech Lab Techniques (New) Multiple-choice knowledge/skills test measuring proficiency in Biotech Lab Techniques. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": "BizTalk (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/biztalk-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in BizTalk. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0050",
+    "search_text": "BizTalk (New) Multiple-choice knowledge/skills test measuring proficiency in BizTalk. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "Business Communication (adaptive)",
+    "url": "https://www.shl.com/products/product-catalog/view/business-communication-adaptive/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Business Communication (adaptive). Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "communication",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0051",
+    "search_text": "Business Communication (adaptive) Multiple-choice knowledge/skills test measuring proficiency in Business Communication (adaptive). Used to screen candidates on job-relevant technical or functional knowledge. communication Knowledge & Skills "
+  },
+  {
+    "name": "Business Communications",
+    "url": "https://www.shl.com/products/product-catalog/view/business-communications/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Business Communications. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "communication",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0052",
+    "search_text": "Business Communications Multiple-choice knowledge/skills test measuring proficiency in Business Communications. Used to screen candidates on job-relevant technical or functional knowledge. communication Knowledge & Skills "
+  },
+  {
+    "name": "C Programming (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/c-programming-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in C Programming. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0053",
+    "search_text": "C Programming (New) Multiple-choice knowledge/skills test measuring proficiency in C Programming. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "C# Programming (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/c-programming-new-4039/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in C# Programming. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0054",
+    "search_text": "C# Programming (New) Multiple-choice knowledge/skills test measuring proficiency in C# Programming. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "C++ Programming (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/c-programming-new-4122/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in C++ Programming. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0055",
+    "search_text": "C++ Programming (New) Multiple-choice knowledge/skills test measuring proficiency in C++ Programming. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "Cardiology and Diabetes Management (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/cardiology-and-diabetes-management-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Cardiology and Diabetes Management. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0056",
+    "search_text": "Cardiology and Diabetes Management (New) Multiple-choice knowledge/skills test measuring proficiency in Cardiology and Diabetes Management. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": "Ceramic Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ceramic-engineering-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Ceramic Engineering. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "technical_knowledge",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0057",
+    "search_text": "Ceramic Engineering (New) Multiple-choice knowledge/skills test measuring proficiency in Ceramic Engineering. Used to screen candidates on job-relevant technical or functional knowledge. technical_knowledge Knowledge & Skills "
+  },
+  {
+    "name": "Chemical Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/chemical-engineering-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Chemical Engineering. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "technical_knowledge",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0058",
+    "search_text": "Chemical Engineering (New) Multiple-choice knowledge/skills test measuring proficiency in Chemical Engineering. Used to screen candidates on job-relevant technical or functional knowledge. technical_knowledge Knowledge & Skills "
+  },
+  {
+    "name": "Cisco AppDynamics (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/cisco-appdynamics-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Cisco AppDynamics. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0059",
+    "search_text": "Cisco AppDynamics (New) Multiple-choice knowledge/skills test measuring proficiency in Cisco AppDynamics. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "Civil Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/civil-engineering-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Civil Engineering. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "technical_knowledge",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0060",
+    "search_text": "Civil Engineering (New) Multiple-choice knowledge/skills test measuring proficiency in Civil Engineering. Used to screen candidates on job-relevant technical or functional knowledge. technical_knowledge Knowledge & Skills "
+  },
+  {
+    "name": "Cloud Computing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/cloud-computing-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Cloud Computing. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0061",
+    "search_text": "Cloud Computing (New) Multiple-choice knowledge/skills test measuring proficiency in Cloud Computing. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": "Core Java (Entry Level) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/core-java-entry-level-new/",
+    "test_type": [
+      "K"
+    ],
+    "description": "Multiple-choice test of foundational Java syntax and OOP concepts suited for entry-level or junior developer screening.",
+    "job_levels": [
+      "Entry-Level",
+      "Graduate"
+    ],
+    "category": "programming",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0062",
+    "search_text": "Core Java (Entry Level) (New) Multiple-choice test of foundational Java syntax and OOP concepts suited for entry-level or junior developer screening. programming Knowledge & Skills Entry-Level Graduate"
+  },
+  {
+    "name": "CSS3 (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/css3-new/",
+    "test_type": [
+      "K"
+    ],
+    "description": "Multiple-choice knowledge test on CSS3 styling, layout (flexbox/grid), responsive design, and selectors.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional"
+    ],
+    "category": "programming",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0063",
+    "search_text": "CSS3 (New) Multiple-choice knowledge test on CSS3 styling, layout (flexbox/grid), responsive design, and selectors. programming Knowledge & Skills Entry-Level Mid-Professional"
+  },
+  {
+    "name": "Customer Service Assessment",
+    "url": "https://www.shl.com/products/product-catalog/view/customer-service-assessment/",
+    "test_type": [
+      "B",
+      "P"
+    ],
+    "description": "Evaluates behavioral tendencies and situational judgement relevant to frontline customer service, including empathy, patience, and problem resolution under pressure.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population"
+    ],
+    "category": "situational_judgement",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Biodata & Situational Judgement",
+      "Personality & Behavior"
+    ],
+    "id": "shl-0064",
+    "search_text": "Customer Service Assessment Evaluates behavioral tendencies and situational judgement relevant to frontline customer service, including empathy, patience, and problem resolution under pressure. situational_judgement Biodata & Situational Judgement Personality & Behavior Entry-Level General Population"
+  },
+  {
+    "name": "Data Analysis (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/data-analysis-new/",
+    "test_type": [
+      "K"
+    ],
+    "description": "Multiple-choice test of core data analysis concepts: descriptive statistics, data cleaning, and interpreting analytical output.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "category": "business_knowledge",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0065",
+    "search_text": "Data Analysis (New) Multiple-choice test of core data analysis concepts: descriptive statistics, data cleaning, and interpreting analytical output. business_knowledge Knowledge & Skills Mid-Professional Professional Individual Contributor"
+  },
+  {
+    "name": "Excel Advanced (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/excel-advanced-new/",
+    "test_type": [
+      "K"
+    ],
+    "description": "Multiple-choice test measuring advanced Microsoft Excel skills: pivot tables, complex formulas, macros, and data analysis functions.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "category": "office_skills",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0066",
+    "search_text": "Excel Advanced (New) Multiple-choice test measuring advanced Microsoft Excel skills: pivot tables, complex formulas, macros, and data analysis functions. office_skills Knowledge & Skills Mid-Professional Professional Individual Contributor"
+  },
+  {
+    "name": "Excel Essentials (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/excel-essentials-new/",
+    "test_type": [
+      "K"
+    ],
+    "description": "Multiple-choice test measuring foundational Microsoft Excel skills: formulas, formatting, and basic data manipulation.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population"
+    ],
+    "category": "office_skills",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0067",
+    "search_text": "Excel Essentials (New) Multiple-choice test measuring foundational Microsoft Excel skills: formulas, formatting, and basic data manipulation. office_skills Knowledge & Skills Entry-Level General Population"
+  },
+  {
+    "name": "Executive Scenarios",
+    "url": "https://www.shl.com/products/product-catalog/view/executive-scenarios/",
+    "test_type": [
+      "E",
+      "B"
+    ],
+    "description": "Realistic strategic business scenarios used in assessment and development centers for senior leaders, evaluating judgement on complex, ambiguous, high-stakes decisions.",
+    "job_levels": [
+      "Director",
+      "Executive"
+    ],
+    "category": "situational_judgement",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Assessment Exercises",
+      "Biodata & Situational Judgement"
+    ],
+    "id": "shl-0068",
+    "search_text": "Executive Scenarios Realistic strategic business scenarios used in assessment and development centers for senior leaders, evaluating judgement on complex, ambiguous, high-stakes decisions. situational_judgement Assessment Exercises Biodata & Situational Judgement Director Executive"
+  },
+  {
+    "name": "Global Skills Assessment (GSA)",
+    "url": "https://www.shl.com/products/product-catalog/view/global-skills-assessment/",
+    "test_type": [
+      "A",
+      "K",
+      "P"
+    ],
+    "description": "A broad, multi-part assessment combining cognitive ability, workplace skills, and behavioral style into a single global report, designed to give a holistic view of a candidate's overall employability across markets and languages.",
+    "job_levels": [
+      "Graduate",
+      "Entry-Level",
+      "General Population",
+      "Professional Individual Contributor"
+    ],
+    "category": "combined",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude",
+      "Knowledge & Skills",
+      "Personality & Behavior"
+    ],
+    "id": "shl-0069",
+    "search_text": "Global Skills Assessment (GSA) A broad, multi-part assessment combining cognitive ability, workplace skills, and behavioral style into a single global report, designed to give a holistic view of a candidate's overall employability across markets and languages. combined Ability & Aptitude Knowledge & Skills Personality & Behavior Graduate Entry-Level General Population Professional Individual Contributor"
+  },
+  {
+    "name": "Global Skills Development Report",
+    "url": "https://www.shl.com/products/product-catalog/view/global-skills-development-report/",
+    "test_type": [
+      "A",
+      "E",
+      "B",
+      "C",
+      "D",
+      "P"
+    ],
+    "source": "live_scrape_verified",
+    "description": "SHL assessment covering Global Skills Development Report. Test type(s): Ability & Aptitude, Assessment Exercises, Biodata & Situational Judgement, Competencies, Development & 360, Personality & Behavior.",
+    "category": "situational_judgement",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude",
+      "Assessment Exercises",
+      "Biodata & Situational Judgement",
+      "Competencies",
+      "Development & 360",
+      "Personality & Behavior"
+    ],
+    "id": "shl-0070",
+    "search_text": "Global Skills Development Report SHL assessment covering Global Skills Development Report. Test type(s): Ability & Aptitude, Assessment Exercises, Biodata & Situational Judgement, Competencies, Development & 360, Personality & Behavior. situational_judgement Ability & Aptitude Assessment Exercises Biodata & Situational Judgement Competencies Development & 360 Personality & Behavior "
+  },
+  {
+    "name": "HTML5 (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/html5-new/",
+    "test_type": [
+      "K"
+    ],
+    "description": "Multiple-choice knowledge test on HTML5 markup, semantic elements, forms, and accessibility basics.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional"
+    ],
+    "category": "programming",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0071",
+    "search_text": "HTML5 (New) Multiple-choice knowledge test on HTML5 markup, semantic elements, forms, and accessibility basics. programming Knowledge & Skills Entry-Level Mid-Professional"
+  },
+  {
+    "name": "Human Resources (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/human-resources-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Human Resources. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "business_functional",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0072",
+    "search_text": "Human Resources (New) Multiple-choice knowledge/skills test measuring proficiency in Human Resources. Used to screen candidates on job-relevant technical or functional knowledge. business_functional Knowledge & Skills "
+  },
+  {
+    "name": "Java 8 (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/java-8-new/",
+    "test_type": [
+      "K"
+    ],
+    "description": "Multiple-choice knowledge test covering Java 8 language fundamentals, OOP concepts, collections, exception handling, and the Java 8 stream/lambda API. Used to screen Java developer candidates.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "category": "programming",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0073",
+    "search_text": "Java 8 (New) Multiple-choice knowledge test covering Java 8 language fundamentals, OOP concepts, collections, exception handling, and the Java 8 stream/lambda API. Used to screen Java developer candidates. programming Knowledge & Skills Mid-Professional Professional Individual Contributor"
+  },
+  {
+    "name": "Java Design Patterns (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/java-design-patterns-new/",
+    "test_type": [
+      "K"
+    ],
+    "description": "Assesses knowledge of common object-oriented design patterns (singleton, factory, observer, etc.) as applied in Java, relevant for senior/mid-level Java engineers designing maintainable systems.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "category": "programming",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0074",
+    "search_text": "Java Design Patterns (New) Assesses knowledge of common object-oriented design patterns (singleton, factory, observer, etc.) as applied in Java, relevant for senior/mid-level Java engineers designing maintainable systems. programming Knowledge & Skills Mid-Professional Professional Individual Contributor"
+  },
+  {
+    "name": "JavaScript (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/javascript-new/",
+    "test_type": [
+      "K"
+    ],
+    "description": "Multiple-choice knowledge test covering core JavaScript language features, asynchronous programming, the DOM, and ES6+ syntax.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "category": "programming",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0075",
+    "search_text": "JavaScript (New) Multiple-choice knowledge test covering core JavaScript language features, asynchronous programming, the DOM, and ES6+ syntax. programming Knowledge & Skills Mid-Professional Professional Individual Contributor"
+  },
+  {
+    "name": "Manager Readiness Report",
+    "url": "https://www.shl.com/products/product-catalog/view/manager-readiness-report/",
+    "test_type": [
+      "P",
+      "C"
+    ],
+    "description": "Combines personality and competency data into a report assessing readiness to move into or succeed in a people-management role.",
+    "job_levels": [
+      "Supervisor",
+      "Manager",
+      "Front Line Manager"
+    ],
+    "category": "personality",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Personality & Behavior",
+      "Competencies"
+    ],
+    "id": "shl-0076",
+    "search_text": "Manager Readiness Report Combines personality and competency data into a report assessing readiness to move into or succeed in a people-management role. personality Personality & Behavior Competencies Supervisor Manager Front Line Manager"
+  },
+  {
+    "name": "Manual Testing (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/manual-testing-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Manual Testing. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0077",
+    "search_text": "Manual Testing (New) Multiple-choice knowledge/skills test measuring proficiency in Manual Testing. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": "Marketing (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/marketing-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Marketing. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "business_functional",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0078",
+    "search_text": "Marketing (New) Multiple-choice knowledge/skills test measuring proficiency in Marketing. Used to screen candidates on job-relevant technical or functional knowledge. business_functional Knowledge & Skills "
+  },
+  {
+    "name": "Motivation Questionnaire (MQ)",
+    "url": "https://www.shl.com/products/product-catalog/view/motivation-questionnaire-mq/",
+    "test_type": [
+      "P"
+    ],
+    "description": "Assesses what energizes, engages, and drives a person's effort at work across 18 dimensions of motivation, helping identify fit with a role's incentive structure and culture.",
+    "job_levels": [
+      "Manager",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "category": "personality",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Personality & Behavior"
+    ],
+    "id": "shl-0079",
+    "search_text": "Motivation Questionnaire (MQ) Assesses what energizes, engages, and drives a person's effort at work across 18 dimensions of motivation, helping identify fit with a role's incentive structure and culture. personality Personality & Behavior Manager Professional Individual Contributor Graduate"
+  },
+  {
+    "name": "Node.js (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/node-js-new/",
+    "test_type": [
+      "K"
+    ],
+    "description": "Multiple-choice knowledge test covering server-side JavaScript with Node.js: event loop, async I/O, npm ecosystem, and common frameworks.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "category": "programming",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0080",
+    "search_text": "Node.js (New) Multiple-choice knowledge test covering server-side JavaScript with Node.js: event loop, async I/O, npm ecosystem, and common frameworks. programming Knowledge & Skills Mid-Professional Professional Individual Contributor"
+  },
+  {
+    "name": "Occupational Personality Questionnaire (OPQ32r)",
+    "url": "https://www.shl.com/products/product-catalog/view/opq32r/",
+    "test_type": [
+      "P"
+    ],
+    "description": "SHL's flagship workplace personality questionnaire. Measures 32 personality characteristics relevant to workplace performance across three domains: relationships with people, thinking style, and feelings and emotions. Widely used for management, professional, and graduate hiring, and for development.",
+    "job_levels": [
+      "Manager",
+      "Professional Individual Contributor",
+      "Graduate",
+      "Director",
+      "Executive"
+    ],
+    "category": "personality",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Personality & Behavior"
+    ],
+    "id": "shl-0081",
+    "search_text": "Occupational Personality Questionnaire (OPQ32r) SHL's flagship workplace personality questionnaire. Measures 32 personality characteristics relevant to workplace performance across three domains: relationships with people, thinking style, and feelings and emotions. Widely used for management, professional, and graduate hiring, and for development. personality Personality & Behavior Manager Professional Individual Contributor Graduate Director Executive"
+  },
+  {
+    "name": "Project Management (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/project-management-new/",
+    "test_type": [
+      "K"
+    ],
+    "description": "Multiple-choice test of project management knowledge: scope, schedule, risk, and stakeholder management, aligned to common PM frameworks.",
+    "job_levels": [
+      "Mid-Professional",
+      "Manager"
+    ],
+    "category": "business_knowledge",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0082",
+    "search_text": "Project Management (New) Multiple-choice test of project management knowledge: scope, schedule, risk, and stakeholder management, aligned to common PM frameworks. business_knowledge Knowledge & Skills Mid-Professional Manager"
+  },
+  {
+    "name": "Python (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/python-new/",
+    "test_type": [
+      "K"
+    ],
+    "description": "Multiple-choice knowledge test covering Python syntax, data structures, OOP, and standard library usage. Used to screen Python developer candidates.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "category": "programming",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0083",
+    "search_text": "Python (New) Multiple-choice knowledge test covering Python syntax, data structures, OOP, and standard library usage. Used to screen Python developer candidates. programming Knowledge & Skills Mid-Professional Professional Individual Contributor"
+  },
+  {
+    "name": "React (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/react-new/",
+    "test_type": [
+      "K"
+    ],
+    "description": "Multiple-choice knowledge test covering React fundamentals: components, hooks, state management, and the virtual DOM.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "category": "programming",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0084",
+    "search_text": "React (New) Multiple-choice knowledge test covering React fundamentals: components, hooks, state management, and the virtual DOM. programming Knowledge & Skills Mid-Professional Professional Individual Contributor"
+  },
+  {
+    "name": "RemoteWork Questionnaire (RWQ)",
+    "url": "https://www.shl.com/products/product-catalog/view/remotework-questionnaire/",
+    "test_type": [
+      "P"
+    ],
+    "description": "Measures behavioral preferences and readiness for remote and hybrid working arrangements, such as self-management, communication style, and isolation tolerance.",
+    "job_levels": [
+      "General Population",
+      "Professional Individual Contributor"
+    ],
+    "category": "personality",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Personality & Behavior"
+    ],
+    "id": "shl-0085",
+    "search_text": "RemoteWork Questionnaire (RWQ) Measures behavioral preferences and readiness for remote and hybrid working arrangements, such as self-management, communication style, and isolation tolerance. personality Personality & Behavior General Population Professional Individual Contributor"
+  },
+  {
+    "name": "Sales Assessment",
+    "url": "https://www.shl.com/products/product-catalog/view/sales-assessment/",
+    "test_type": [
+      "P",
+      "B"
+    ],
+    "description": "Combines a personality-based sales potential measure with situational judgement covering the full sales cycle, used for hiring and developing sales professionals.",
+    "job_levels": [
+      "Entry-Level",
+      "Professional Individual Contributor"
+    ],
+    "category": "situational_judgement",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Personality & Behavior",
+      "Biodata & Situational Judgement"
+    ],
+    "id": "shl-0086",
+    "search_text": "Sales Assessment Combines a personality-based sales potential measure with situational judgement covering the full sales cycle, used for hiring and developing sales professionals. situational_judgement Personality & Behavior Biodata & Situational Judgement Entry-Level Professional Individual Contributor"
+  },
+  {
+    "name": "Situational Judgement Test - Contact Center",
+    "url": "https://www.shl.com/products/product-catalog/view/contact-center-situational-judgement-test/",
+    "test_type": [
+      "B"
+    ],
+    "description": "Presents realistic contact-center scenarios (irate customers, competing priorities, policy conflicts) and asks candidates to judge the most and least effective responses. Predicts customer-handling and service-recovery behavior.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population"
+    ],
+    "category": "situational_judgement",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Biodata & Situational Judgement"
+    ],
+    "id": "shl-0087",
+    "search_text": "Situational Judgement Test - Contact Center Presents realistic contact-center scenarios (irate customers, competing priorities, policy conflicts) and asks candidates to judge the most and least effective responses. Predicts customer-handling and service-recovery behavior. situational_judgement Biodata & Situational Judgement Entry-Level General Population"
+  },
+  {
+    "name": "Situational Judgement Test - Sales",
+    "url": "https://www.shl.com/products/product-catalog/view/sales-situational-judgement-test/",
+    "test_type": [
+      "B"
+    ],
+    "description": "Presents realistic sales scenarios covering prospecting, objection handling, negotiation, and closing, asking candidates to judge the most effective course of action. Predicts sales-role fit and consultative selling behavior.",
+    "job_levels": [
+      "Entry-Level",
+      "Professional Individual Contributor"
+    ],
+    "category": "situational_judgement",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Biodata & Situational Judgement"
+    ],
+    "id": "shl-0088",
+    "search_text": "Situational Judgement Test - Sales Presents realistic sales scenarios covering prospecting, objection handling, negotiation, and closing, asking candidates to judge the most effective course of action. Predicts sales-role fit and consultative selling behavior. situational_judgement Biodata & Situational Judgement Entry-Level Professional Individual Contributor"
+  },
+  {
+    "name": "Spring (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/spring-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Spring. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0089",
+    "search_text": "Spring (New) Multiple-choice knowledge/skills test measuring proficiency in Spring. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "SQL (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sql-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in SQL. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "programming",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0090",
+    "search_text": "SQL (New) Multiple-choice knowledge/skills test measuring proficiency in SQL. Used to screen candidates on job-relevant technical or functional knowledge. programming Knowledge & Skills "
+  },
+  {
+    "name": "SQL Server (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sql-server-new/",
+    "test_type": [
+      "K"
+    ],
+    "description": "Multiple-choice test measuring knowledge of Microsoft SQL Server: T-SQL queries, joins, indexing, and stored procedures.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "category": "programming",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0091",
+    "search_text": "SQL Server (New) Multiple-choice test measuring knowledge of Microsoft SQL Server: T-SQL queries, joins, indexing, and stored procedures. programming Knowledge & Skills Mid-Professional Professional Individual Contributor"
+  },
+  {
+    "name": "Verbal Reasoning (Advanced)",
+    "url": "https://www.shl.com/products/product-catalog/view/verbal-reasoning-advanced/",
+    "test_type": [
+      "A"
+    ],
+    "description": "A more challenging variant of verbal reasoning intended for senior professional and executive-level roles requiring nuanced comprehension of dense text.",
+    "job_levels": [
+      "Manager",
+      "Director",
+      "Executive"
+    ],
+    "category": "cognitive",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0092",
+    "search_text": "Verbal Reasoning (Advanced) A more challenging variant of verbal reasoning intended for senior professional and executive-level roles requiring nuanced comprehension of dense text. cognitive Ability & Aptitude Manager Director Executive"
+  },
+  {
+    "name": "Verify - G+",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-g/",
+    "test_type": [
+      "A"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Cognitive ability assessment related to Verify - G+.",
+    "category": "cognitive",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0093",
+    "search_text": "Verify - G+ Cognitive ability assessment related to Verify - G+. cognitive Ability & Aptitude "
+  },
+  {
+    "name": "Verify - General Ability Screen",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-general-ability-screen/",
+    "test_type": [
+      "A"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Cognitive ability assessment related to Verify - General Ability Screen.",
+    "category": "cognitive",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0094",
+    "search_text": "Verify - General Ability Screen Cognitive ability assessment related to Verify - General Ability Screen. cognitive Ability & Aptitude "
+  },
+  {
+    "name": "Verify - Inductive Reasoning (2014)",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-inductive-reasoning-2014/",
+    "test_type": [
+      "A"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Cognitive ability assessment related to Verify - Inductive Reasoning (2014).",
+    "category": "cognitive",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0095",
+    "search_text": "Verify - Inductive Reasoning (2014) Cognitive ability assessment related to Verify - Inductive Reasoning (2014). cognitive Ability & Aptitude "
+  },
+  {
+    "name": "Verify - Numerical Ability",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-numerical-ability/",
+    "test_type": [
+      "A"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Cognitive ability assessment related to Verify - Numerical Ability.",
+    "category": "cognitive",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0096",
+    "search_text": "Verify - Numerical Ability Cognitive ability assessment related to Verify - Numerical Ability. cognitive Ability & Aptitude "
+  },
+  {
+    "name": "Verify - Technical Checking - Next Generation",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-technical-checking-next-generation/",
+    "test_type": [
+      "A"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Cognitive ability assessment related to Verify - Technical Checking - Next Generation.",
+    "category": "cognitive",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0097",
+    "search_text": "Verify - Technical Checking - Next Generation Cognitive ability assessment related to Verify - Technical Checking - Next Generation. cognitive Ability & Aptitude "
+  },
+  {
+    "name": "Verify - Verbal Ability - Next Generation",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-verbal-ability-next-generation/",
+    "test_type": [
+      "A"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Cognitive ability assessment related to Verify - Verbal Ability - Next Generation.",
+    "category": "cognitive",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0098",
+    "search_text": "Verify - Verbal Ability - Next Generation Cognitive ability assessment related to Verify - Verbal Ability - Next Generation. cognitive Ability & Aptitude "
+  },
+  {
+    "name": "Verify - Working with Information",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-working-with-information/",
+    "test_type": [
+      "A"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Cognitive ability assessment related to Verify - Working with Information.",
+    "category": "cognitive",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0099",
+    "search_text": "Verify - Working with Information Cognitive ability assessment related to Verify - Working with Information. cognitive Ability & Aptitude "
+  },
+  {
+    "name": "Verify Deductive Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-deductive-reasoning/",
+    "test_type": [
+      "A"
+    ],
+    "description": "Measures the ability to draw logical conclusions from stated premises, evaluate arguments, and identify strengths and weaknesses in reasoning. Relevant for roles requiring rigorous logical analysis.",
+    "job_levels": [
+      "Professional Individual Contributor",
+      "Manager"
+    ],
+    "category": "cognitive",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0100",
+    "search_text": "Verify Deductive Reasoning Measures the ability to draw logical conclusions from stated premises, evaluate arguments, and identify strengths and weaknesses in reasoning. Relevant for roles requiring rigorous logical analysis. cognitive Ability & Aptitude Professional Individual Contributor Manager"
+  },
+  {
+    "name": "Verify G+ (General Ability)",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-g-plus/",
+    "test_type": [
+      "A"
+    ],
+    "description": "A short, adaptive test of general mental ability combining verbal, numerical, and inductive reasoning into a single composite score. Commonly used as a fast, robust screen for cognitive potential across roles and levels.",
+    "job_levels": [
+      "Graduate",
+      "Professional Individual Contributor",
+      "Manager"
+    ],
+    "category": "cognitive",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0101",
+    "search_text": "Verify G+ (General Ability) A short, adaptive test of general mental ability combining verbal, numerical, and inductive reasoning into a single composite score. Commonly used as a fast, robust screen for cognitive potential across roles and levels. cognitive Ability & Aptitude Graduate Professional Individual Contributor Manager"
+  },
+  {
+    "name": "Verify G+ - Ability Test Report",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-g-ability-test-report/",
+    "test_type": [
+      "A"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Cognitive ability assessment related to Verify G+ - Ability Test Report.",
+    "category": "cognitive",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0102",
+    "search_text": "Verify G+ - Ability Test Report Cognitive ability assessment related to Verify G+ - Ability Test Report. cognitive Ability & Aptitude "
+  },
+  {
+    "name": "Verify G+ - Candidate Report",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-g-candidate-report/",
+    "test_type": [
+      "A"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Cognitive ability assessment related to Verify G+ - Candidate Report.",
+    "category": "cognitive",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0103",
+    "search_text": "Verify G+ - Candidate Report Cognitive ability assessment related to Verify G+ - Candidate Report. cognitive Ability & Aptitude "
+  },
+  {
+    "name": "Verify Inductive Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-inductive-reasoning/",
+    "test_type": [
+      "A"
+    ],
+    "description": "Measures fluid intelligence and the ability to identify patterns and relationships among abstract shapes and figures, independent of language or numerical skill. Good predictor of learning agility and problem-solving.",
+    "job_levels": [
+      "Graduate",
+      "Professional Individual Contributor",
+      "Manager"
+    ],
+    "category": "cognitive",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0104",
+    "search_text": "Verify Inductive Reasoning Measures fluid intelligence and the ability to identify patterns and relationships among abstract shapes and figures, independent of language or numerical skill. Good predictor of learning agility and problem-solving. cognitive Ability & Aptitude Graduate Professional Individual Contributor Manager"
+  },
+  {
+    "name": "Verify Interactive Ability Report",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-interactive-ability-report/",
+    "test_type": [
+      "A"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Cognitive ability assessment related to Verify Interactive Ability Report.",
+    "category": "cognitive",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0105",
+    "search_text": "Verify Interactive Ability Report Cognitive ability assessment related to Verify Interactive Ability Report. cognitive Ability & Aptitude "
+  },
+  {
+    "name": "Verify Interactive G+ Candidate Report",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-interactive-g-candidate-report/",
+    "test_type": [
+      "A"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Cognitive ability assessment related to Verify Interactive G+ Candidate Report.",
+    "category": "cognitive",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0106",
+    "search_text": "Verify Interactive G+ Candidate Report Cognitive ability assessment related to Verify Interactive G+ Candidate Report. cognitive Ability & Aptitude "
+  },
+  {
+    "name": "Verify Interactive G+ Report",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-interactive-g-report/",
+    "test_type": [
+      "A"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Cognitive ability assessment related to Verify Interactive G+ Report.",
+    "category": "cognitive",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0107",
+    "search_text": "Verify Interactive G+ Report Cognitive ability assessment related to Verify Interactive G+ Report. cognitive Ability & Aptitude "
+  },
+  {
+    "name": "Verify Interactive Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-interactive/",
+    "test_type": [
+      "A"
+    ],
+    "description": "An adaptive cognitive ability test suited for candidates with little or no experience of traditional testing. Uses game-based interactive items to assess general reasoning capacity in an engaging, low-anxiety format.",
+    "job_levels": [
+      "Graduate",
+      "Entry-Level",
+      "General Population"
+    ],
+    "category": "cognitive",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0108",
+    "search_text": "Verify Interactive Reasoning An adaptive cognitive ability test suited for candidates with little or no experience of traditional testing. Uses game-based interactive items to assess general reasoning capacity in an engaging, low-anxiety format. cognitive Ability & Aptitude Graduate Entry-Level General Population"
+  },
+  {
+    "name": "Verify Mechanical Comprehension",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-mechanical-comprehension/",
+    "test_type": [
+      "A"
+    ],
+    "description": "Assesses understanding of basic mechanical and physical principles such as levers, gears, and pulleys. Used for technical, engineering, manufacturing, and maintenance roles.",
+    "job_levels": [
+      "Entry-Level",
+      "Professional Individual Contributor"
+    ],
+    "category": "cognitive",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0109",
+    "search_text": "Verify Mechanical Comprehension Assesses understanding of basic mechanical and physical principles such as levers, gears, and pulleys. Used for technical, engineering, manufacturing, and maintenance roles. cognitive Ability & Aptitude Entry-Level Professional Individual Contributor"
+  },
+  {
+    "name": "Verify Numerical Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-numerical-reasoning/",
+    "test_type": [
+      "A"
+    ],
+    "description": "Measures the ability to interpret and reason with numerical data presented in tables, charts, and graphs, without requiring advanced mathematics knowledge. Predicts performance in roles requiring analysis of numerical information.",
+    "job_levels": [
+      "Graduate",
+      "Professional Individual Contributor",
+      "Manager"
+    ],
+    "category": "cognitive",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0110",
+    "search_text": "Verify Numerical Reasoning Measures the ability to interpret and reason with numerical data presented in tables, charts, and graphs, without requiring advanced mathematics knowledge. Predicts performance in roles requiring analysis of numerical information. cognitive Ability & Aptitude Graduate Professional Individual Contributor Manager"
+  },
+  {
+    "name": "Verify Numerical Reasoning (Adaptive)",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-numerical-reasoning-adaptive/",
+    "test_type": [
+      "A"
+    ],
+    "description": "An item-response-theory (IRT) adaptive version of numerical reasoning that adjusts item difficulty in real time based on candidate responses, shortening test time while retaining precision.",
+    "job_levels": [
+      "Graduate",
+      "Professional Individual Contributor"
+    ],
+    "category": "cognitive",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0111",
+    "search_text": "Verify Numerical Reasoning (Adaptive) An item-response-theory (IRT) adaptive version of numerical reasoning that adjusts item difficulty in real time based on candidate responses, shortening test time while retaining precision. cognitive Ability & Aptitude Graduate Professional Individual Contributor"
+  },
+  {
+    "name": "Verify Verbal Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-verbal-reasoning/",
+    "test_type": [
+      "A"
+    ],
+    "description": "Measures the ability to understand and evaluate the logic of written arguments and passages of text, used to predict performance in roles requiring comprehension of complex written material.",
+    "job_levels": [
+      "Graduate",
+      "Professional Individual Contributor",
+      "Manager"
+    ],
+    "category": "cognitive",
+    "source": "knowledge_seed_unverified_url",
+    "languages": [],
+    "test_type_labels": [
+      "Ability & Aptitude"
+    ],
+    "id": "shl-0112",
+    "search_text": "Verify Verbal Reasoning Measures the ability to understand and evaluate the logic of written arguments and passages of text, used to predict performance in roles requiring comprehension of complex written material. cognitive Ability & Aptitude Graduate Professional Individual Contributor Manager"
+  },
+  {
+    "name": "Written English v1",
+    "url": "https://www.shl.com/products/product-catalog/view/written-english-v1/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Written English v1. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0113",
+    "search_text": "Written English v1 Multiple-choice knowledge/skills test measuring proficiency in Written English v1. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": "Written Spanish",
+    "url": "https://www.shl.com/products/product-catalog/view/written-spanish/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Written Spanish. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0114",
+    "search_text": "Written Spanish Multiple-choice knowledge/skills test measuring proficiency in Written Spanish. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  },
+  {
+    "name": "Zabbix (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/zabbix-new/",
+    "test_type": [
+      "K"
+    ],
+    "source": "live_scrape_verified",
+    "description": "Multiple-choice knowledge/skills test measuring proficiency in Zabbix. Used to screen candidates on job-relevant technical or functional knowledge.",
+    "category": "general_knowledge_skills",
+    "job_levels": [],
+    "languages": [],
+    "test_type_labels": [
+      "Knowledge & Skills"
+    ],
+    "id": "shl-0115",
+    "search_text": "Zabbix (New) Multiple-choice knowledge/skills test measuring proficiency in Zabbix. Used to screen candidates on job-relevant technical or functional knowledge. general_knowledge_skills Knowledge & Skills "
+  }
+]
